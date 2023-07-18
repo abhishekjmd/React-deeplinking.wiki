@@ -1,1 +1,10 @@
-https://cloudwatch.amazonaws.com/dashboard.html?dashboard=Demo&context=eyJSIjoidXMtZWFzdC0xIiwiRCI6ImN3LWRiLTY4OTAzMzkwMDExMiIsIlUiOiJ1cy1lYXN0LTFfS1NEWWJWVWxxIiwiQyI6IjUyMjlrY2Nhajk0azllaDRyOGpoN3A0cW1uIiwiSSI6InVzLWVhc3QtMTo1OGM5NWQzYy1mNmI1LTQyNDYtOWJkYi1hMmE0MzhmNDRiZTkiLCJNIjoiUHVibGljIn0=
+``
+<html>
+<head>
+  <title>AWS CloudWatch Widget</title>
+</head>
+<body>
+  <iframe src="https://ap-south-1.console.aws.amazon.com/cloudwatch/home?region=ap-south-1#dashboards/dashboard/Demo" width="100%" height="500"></iframe>
+</body>
+</html>
+``
