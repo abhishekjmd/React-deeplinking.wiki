@@ -1,16 +1,1 @@
-Welcome to the React-deeplinking wiki!
-## AWS CloudWatch Dashboard
-{
-    "widgets": [
-        {
-            "height": 1,
-            "width": 19,
-            "y": 0,
-            "x": 0,
-            "type": "text",
-            "properties": {
-                "markdown": "# This text is generated in aws cloudwatch"
-            }
-        }
-    ]
-}
+https://cloudwatch.amazonaws.com/dashboard.html?dashboard=Demo&context=eyJSIjoidXMtZWFzdC0xIiwiRCI6ImN3LWRiLTY4OTAzMzkwMDExMiIsIlUiOiJ1cy1lYXN0LTFfS1NEWWJWVWxxIiwiQyI6IjUyMjlrY2Nhajk0azllaDRyOGpoN3A0cW1uIiwiSSI6InVzLWVhc3QtMTo1OGM5NWQzYy1mNmI1LTQyNDYtOWJkYi1hMmE0MzhmNDRiZTkiLCJNIjoiUHVibGljIn0=
